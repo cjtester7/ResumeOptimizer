@@ -1,0 +1,6 @@
+{
+  "name": "Resume Optimizer",
+  "description": "A comprehensive application designed to build, customize, and optimize resumes for specific jobs with step-by-step builders, full form options, interactive assistant chat, and cover letter generators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
